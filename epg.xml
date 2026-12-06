@@ -3,45 +3,6 @@
   <channel id="cinemo.ph">
     <display-name>CineMo</display-name>
   </channel>
-  <programme start="20261205000000 +0800" stop="20261205010000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinekwela</title>
-  </programme>
-  <programme start="20261205010000 +0800" stop="20261205030000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinesaya</title>
-  </programme>
-  <programme start="20261205030000 +0800" stop="20261205050000 +0800" channel="cinemo.ph">
-    <title lang="en">Super Sine</title>
-  </programme>
-  <programme start="20261205050000 +0800" stop="20261205070000 +0800" channel="cinemo.ph">
-    <title lang="en">Cineuna</title>
-  </programme>
-  <programme start="20261205070000 +0800" stop="20261205090000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinesigaw</title>
-  </programme>
-  <programme start="20261205090000 +0800" stop="20261205110000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinekilig</title>
-  </programme>
-  <programme start="20261205110000 +0800" stop="20261205130000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinesaya</title>
-  </programme>
-  <programme start="20261205130000 +0800" stop="20261205150000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinematapang</title>
-  </programme>
-  <programme start="20261205150000 +0800" stop="20261205170000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinesiga</title>
-  </programme>
-  <programme start="20261205170000 +0800" stop="20261205190000 +0800" channel="cinemo.ph">
-    <title lang="en">Super Sabado Sine</title>
-  </programme>
-  <programme start="20261205190000 +0800" stop="20261205210000 +0800" channel="cinemo.ph">
-    <title lang="en">Dolphy Hari Ng Comedy</title>
-  </programme>
-  <programme start="20261205210000 +0800" stop="20261205230000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinematon</title>
-  </programme>
-  <programme start="20261205230000 +0800" stop="20261206000000 +0800" channel="cinemo.ph">
-    <title lang="en">Cinekwela</title>
-  </programme>
   <programme start="20261206000000 +0800" stop="20261206010000 +0800" channel="cinemo.ph">
     <title lang="en">Cinekwela</title>
   </programme>
@@ -289,6 +250,45 @@
     <title lang="en">Cineaksyon</title>
   </programme>
   <programme start="20261211230000 +0800" stop="20261212000000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinekwela</title>
+  </programme>
+  <programme start="20261212000000 +0800" stop="20261212010000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinekwela</title>
+  </programme>
+  <programme start="20261212010000 +0800" stop="20261212030000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinesaya</title>
+  </programme>
+  <programme start="20261212030000 +0800" stop="20261212050000 +0800" channel="cinemo.ph">
+    <title lang="en">Super Sine</title>
+  </programme>
+  <programme start="20261212050000 +0800" stop="20261212070000 +0800" channel="cinemo.ph">
+    <title lang="en">Cineuna</title>
+  </programme>
+  <programme start="20261212070000 +0800" stop="20261212090000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinesigaw</title>
+  </programme>
+  <programme start="20261212090000 +0800" stop="20261212110000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinekilig</title>
+  </programme>
+  <programme start="20261212110000 +0800" stop="20261212130000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinesaya</title>
+  </programme>
+  <programme start="20261212130000 +0800" stop="20261212150000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinematapang</title>
+  </programme>
+  <programme start="20261212150000 +0800" stop="20261212170000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinesiga</title>
+  </programme>
+  <programme start="20261212170000 +0800" stop="20261212190000 +0800" channel="cinemo.ph">
+    <title lang="en">Super Sabado Sine</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212210000 +0800" channel="cinemo.ph">
+    <title lang="en">Dolphy Hari Ng Comedy</title>
+  </programme>
+  <programme start="20261212210000 +0800" stop="20261212230000 +0800" channel="cinemo.ph">
+    <title lang="en">Cinematon</title>
+  </programme>
+  <programme start="20261212230000 +0800" stop="20261213000000 +0800" channel="cinemo.ph">
     <title lang="en">Cinekwela</title>
   </programme>
 </tv>
